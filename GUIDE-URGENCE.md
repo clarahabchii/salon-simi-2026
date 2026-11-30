@@ -16,7 +16,7 @@ Les réponses arrivent au même endroit.
 
 ## 2. Modifier un texte de la page
 
-1. Ouvrez le dépôt GitHub de la page (lien envoyé par Clara) et connectez-vous.
+1. Ouvrez le dépôt GitHub de la page, https://github.com/clarahabchii/salon-simi-2026, et connectez-vous.
 2. Cliquez sur **index.html**, puis sur l'icône **crayon** (« Edit this file ») en haut à droite.
 3. Trouvez le texte à changer avec **Ctrl+F** (Cmd+F sur Mac). Modifiez **seulement le texte visible**, sans toucher aux `<balises>` ni aux guillemets.
 4. Cliquez sur **Commit changes…**, puis encore sur **Commit changes**.
