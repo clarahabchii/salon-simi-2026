@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#121327">
+<meta name="description" content="Rencontrez Joya Groupe Immobilier au SIMI 2026 et demandez à être rappelé.">
+<title>Joya Groupe Immobilier — SIMI 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  /* ===== Charte : mêmes valeurs que le site Salon de la Copro ===== */
+  :root{
+    --navy:#121327;          /* couleur principale du site copro */
+    --accent:#c9a96a;        /* couleur des boutons */
+    --font:"Inter";          /* police du site copro */
+    --bg:#ffffff;
+    --soft:#f4f4f7;
+    --ink:#121327;
+    --muted:#5b5e78;
+    --line:#dcdde8;
+    --error:#b3261e;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#0f1022; --soft:#181a33; --ink:#eceef8; --muted:#a6a9c4; --line:#2e3156; --error:#ff8a80;
+    }
+  }
+  *{box-sizing:border-box}
+  :root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+  html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+  @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+  body{margin:0;font-family:var(--font),system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;font-size:17px}
+  img{max-width:100%}
+  h1,h2,h3{line-height:1.15;margin:0;font-weight:700}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+  .hero{background:var(--navy);color:#fff;padding:28px 0 64px}
+  .logo{height:36px;width:auto;display:block;margin-bottom:56px}
+  .logo-text{display:block;font-size:26px;font-weight:700;letter-spacing:.04em;margin-bottom:56px}
+  .kicker{color:var(--accent);font-weight:600;margin:0 0 12px}
+  .hero h1{font-size:clamp(36px,5.5vw,60px)}
+  .hero h1 span{display:block;font-weight:500;font-size:.5em;margin-top:10px;color:#d5d7ea}
+  .hero p.intro{color:#d5d7ea;max-width:56ch;margin:22px 0 30px}
+  .btn{display:inline-block;background:var(--accent);color:var(--navy);font-weight:700;text-decoration:none;padding:15px 28px;border-radius:999px;border:0;font-size:16px;cursor:pointer;font-family:inherit}
+  .btn:focus-visible,.chip input:focus-visible+span,input:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:56px;padding-top:28px;border-top:1px solid rgba(255,255,255,.15)}
+  .facts strong{display:block;font-size:clamp(22px,3vw,32px)}
+  .facts small{color:#c8cae0;font-size:14px}
+
+  section{padding:72px 0}
+  h2{font-size:clamp(28px,3.6vw,40px)}
+  .why{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px 40px}
+  .why h3{font-size:19px;margin-bottom:8px}
+  .why p{margin:0;color:var(--muted);font-size:16px}
+
+  .form-section{background:var(--soft)}
+  .form-head{text-align:center}
+  .form-head p{color:var(--muted);margin:10px 0 0}
+  form,.done{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:32px;max-width:640px;margin:32px auto 0}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label.field{display:block;font-size:14px;font-weight:600;margin-bottom:14px}
+  .opt{font-weight:500;color:var(--muted)}
+  input[type=text],input[type=email],input[type=tel],textarea{display:block;width:100%;margin-top:6px;padding:12px 14px;font:inherit;font-size:16px;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:10px}
+  textarea{min-height:84px;resize:vertical}
+  fieldset{border:0;margin:6px 0 18px;padding:0}
+  legend{font-weight:700;font-size:15px;margin-bottom:10px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{position:relative}
+  .chip input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+  .chip span{display:inline-block;padding:9px 15px;border:1px solid var(--line);border-radius:999px;background:var(--bg);font-size:15px;cursor:pointer}
+  .chip input:checked+span{background:var(--navy);color:#fff;border-color:var(--navy)}
+  @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .chip input:checked+span{background:var(--accent);color:var(--navy);border-color:var(--accent)}}
+  .consent{display:flex;gap:12px;align-items:flex-start;font-size:14px;color:var(--muted);margin:6px 0 18px}
+  .consent input{margin-top:4px;width:18px;height:18px;flex:none}
+  .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+  [hidden]{display:none !important}
+  label.field.other{margin:12px 0 0;max-width:360px}
+  .error{color:var(--error);font-size:14px;font-weight:600;min-height:20px;margin:0 0 10px}
+  form .btn{width:100%}
+  .done{text-align:center}
+  .done h3{font-size:26px;margin-bottom:8px}
+  .done p{color:var(--muted);margin:0 0 22px}
+  .btn-outline{background:transparent;color:var(--ink);border:1px solid var(--line)}
+
+  footer{background:var(--navy);color:#c8cae0;padding:40px 0;font-size:15px}
+  footer .logo,footer .logo-text{margin-bottom:18px;height:30px}
+  footer a{color:#fff}
+
+  @media (max-width:700px){
+    .row,.facts{grid-template-columns:1fr}
+    .facts{gap:14px}
+    form,.done{padding:22px 16px}
+    section{padding:56px 0}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <img class="logo" src="joya-logo-white.png" alt="Joya Groupe Immobilier" onerror="this.outerHTML='<span class=&quot;logo-text&quot;>JOYA</span>'">
+    <p class="kicker">SIMI 2026</p>
+    <h1>Joya Groupe Immobilier<span>Votre immobilier à Paris, avec un seul interlocuteur</span></h1>
+    <p class="intro">Investissement, immobilier d’entreprise, gestion locative et syndic&nbsp;: on accompagne investisseurs, entreprises et propriétaires sur tout le cycle de leurs actifs. Laissez-nous vos coordonnées&nbsp;: un conseiller vous rappelle au moment qui vous convient.</p>
+    <a class="btn" href="#rappel">Être rappelé</a>
+    <div class="facts">
+      <div><strong>8–10 déc. 2026</strong><small>Trois jours de salon</small></div>
+      <div><strong>Porte de Versailles</strong><small>Paris Expo, Pavillon 1</small></div>
+      <div><strong id="stand">Stand Joya</strong><small>Venez nous rencontrer</small></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <h2>Pourquoi nous choisir</h2>
+      <ul class="why">
+        <li><h3>Un interlocuteur unique</h3><p>Acquisition, location, gestion, syndic&nbsp;: un seul groupe suit votre actif de bout en bout.</p></li>
+        <li><h3>Immobilier d’entreprise</h3><p>Bureaux, commerces et locaux tertiaires, à l’achat comme à la location.</p></li>
+        <li><h3>Investissement</h3><p>Recherche d’actifs, arbitrage et valorisation de votre patrimoine à Paris et en Île-de-France.</p></li>
+        <li><h3>Gestion au quotidien</h3><p>Gestion locative et syndic de copropriété, avec un gestionnaire dédié.</p></li>
+        <li><h3>Logement des collaborateurs</h3><p>On trouve et on gère les logements de vos cadres pour soulager vos équipes RH.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="form-section" id="rappel">
+    <div class="wrap">
+      <div class="form-head">
+        <h2>Être rappelé</h2>
+        <p>Cela prend moins d’une minute.</p>
+      </div>
+
+      <form id="simi-form" novalidate>
+        <div class="row">
+          <label class="field">Prénom<input type="text" name="prenom" autocomplete="given-name"></label>
+          <label class="field">Nom<input type="text" name="nom" autocomplete="family-name"></label>
+        </div>
+        <div class="row">
+          <label class="field">E-mail<input type="email" name="email" autocomplete="email"></label>
+          <label class="field">Téléphone<input type="tel" name="telephone" autocomplete="tel"></label>
+        </div>
+        <label class="field">Société <span class="opt">(facultatif)</span><input type="text" name="societe" autocomplete="organization"></label>
+
+        <fieldset>
+          <legend>Vous êtes… <span class="opt">(plusieurs choix possibles)</span></legend>
+          <div class="chips">
+            <label class="chip"><input type="checkbox" name="profil" value="Investisseur"><span>Investisseur</span></label>
+            <label class="chip"><input type="checkbox" name="profil" value="Entreprise"><span>Entreprise</span></label>
+            <label class="chip"><input type="checkbox" name="profil" value="Propriétaire"><span>Propriétaire</span></label>
+            <label class="chip"><input type="checkbox" name="profil" value="Promoteur / foncière"><span>Promoteur / foncière</span></label>
+            <label class="chip"><input type="checkbox" name="profil" value="Partenaire"><span>Partenaire</span></label>
+            <label class="chip"><input type="checkbox" name="profil" value="Autre"><span>Autre</span></label>
+          </div>
+          <label class="field other" data-for="profil" hidden>Précisez<input type="text" name="profil_autre" maxlength="150"></label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Votre besoin <span class="opt">(plusieurs choix possibles)</span></legend>
+          <div class="chips">
+            <label class="chip"><input type="checkbox" name="besoin" value="Investir / acheter"><span>Investir / acheter</span></label>
+            <label class="chip"><input type="checkbox" name="besoin" value="Vendre"><span>Vendre</span></label>
+            <label class="chip"><input type="checkbox" name="besoin" value="Louer"><span>Louer</span></label>
+            <label class="chip"><input type="checkbox" name="besoin" value="Property management"><span>Property management</span></label>
+            <label class="chip"><input type="checkbox" name="besoin" value="Syndic de copropriété"><span>Syndic de copropriété</span></label>
+            <label class="chip"><input type="checkbox" name="besoin" value="Autre"><span>Autre</span></label>
+          </div>
+          <label class="field other" data-for="besoin" hidden>Précisez<input type="text" name="besoin_autre" maxlength="150"></label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Quand préférez-vous être rappelé&nbsp;? <span class="opt">(plusieurs choix possibles)</span></legend>
+          <div class="chips">
+            <label class="chip"><input type="checkbox" name="creneau" value="Matin"><span>Matin</span></label>
+            <label class="chip"><input type="checkbox" name="creneau" value="Midi"><span>Midi</span></label>
+            <label class="chip"><input type="checkbox" name="creneau" value="Après-midi"><span>Après-midi</span></label>
+            <label class="chip"><input type="checkbox" name="creneau" value="Soir"><span>Soir</span></label>
+          </div>
+        </fieldset>
+
+        <label class="field">Message <span class="opt">(facultatif)</span><textarea name="message"></textarea></label>
+
+        <div class="hp" aria-hidden="true"><label>Site web<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+
+        <label class="consent">
+          <input type="checkbox" name="consentement" value="Oui">
+          <span>J’accepte que Joya Groupe Immobilier utilise ces informations pour me recontacter au sujet de ma demande. <a href="https://www.joya.fr/mentions-legales#donnees-personnelles" target="_blank" rel="noopener">En savoir plus sur vos données</a>.</span>
+        </label>
+
+        <p class="error" id="form-error" role="alert"></p>
+        <button class="btn" type="submit" id="submit-btn">Je souhaite être rappelé</button>
+      </form>
+
+      <div class="done" id="done" hidden>
+        <h3>Demande envoyée</h3>
+        <p>Merci, un conseiller Joya vous rappelle au moment qui vous convient.</p>
+        <button class="btn btn-outline" type="button" id="again">Nouvelle demande</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img class="logo" src="joya-logo-white.png" alt="Joya Groupe Immobilier" onerror="this.outerHTML='<span class=&quot;logo-text&quot;>JOYA</span>'">
+    Joya Groupe Immobilier<br>
+    59 rue de Châteaudun, 75009 Paris<br>
+    <a href="tel:+33149536000">01 49 53 60 00</a> &nbsp;|&nbsp; <a href="https://www.joya.fr" target="_blank" rel="noopener">joya.fr</a>
+  </div>
+</footer>
+
+<script>
+  // ===================== À REMPLIR =====================
+  // Colle ici le lien prérempli de ton Google Form (voir les étapes)
+  const GOOGLE_FORM_PREFILL_LINK = "https://docs.google.com/forms/d/e/1FAIpQLSdqTEeX6jia2wYlow0HJlSHfhtle9rzRLs3vnHvw3olFI4L9g/viewform?usp=pp_url&entry.1788302682=prenom&entry.1408584539=nom&entry.1765309524=email&entry.556700408=telephone&entry.596357538=societe&entry.2142090500=profil&entry.907364816=besoin&entry.331069057=creneau&entry.1109946838=message&entry.672632519=consentement";
+  // Numéro de stand (laisse vide si tu ne l'as pas)
+  const STAND = "";
+  // =====================================================
+
+  if (STAND) document.getElementById("stand").textContent = "Stand " + STAND;
+
+  // Lit le lien prérempli : chaque champ du Google Form contient le nom du champ de la page
+  function formTarget() {
+    const url = new URL(GOOGLE_FORM_PREFILL_LINK);
+    const map = {};
+    url.searchParams.forEach((value, key) => {
+      if (key.startsWith("entry.")) map[value.trim().toLowerCase()] = key;
+    });
+    const action = url.origin + url.pathname.replace(/viewform$/, "formResponse");
+    return { action, map };
+  }
+
+  const form = document.getElementById("simi-form");
+  const errorBox = document.getElementById("form-error");
+  const btn = document.getElementById("submit-btn");
+  const done = document.getElementById("done");
+  const QUEUE_KEY = "simi2026_pending";
+
+  // Champ « Précisez » : visible seulement quand « Autre » est coché
+  const others = [...document.querySelectorAll(".other")].map((box) => {
+    const cb = form.querySelector(`input[name="${box.dataset.for}"][value="Autre"]`);
+    const sync = (focus) => {
+      box.hidden = !cb.checked;
+      if (cb.checked && focus) box.querySelector("input").focus();
+    };
+    cb.addEventListener("change", () => sync(true));
+    sync(false);
+    return sync;
+  });
+  const syncOthers = () => others.forEach((sync) => sync(false));
+
+  function collect() {
+    const fd = new FormData(form);
+    const v = (n) => (fd.get(n) || "").toString().trim();
+    // Plusieurs choix possibles : envoyés séparés par des virgules, « Autre » complété par la précision
+    const many = (n) => fd.getAll(n).map((x) => {
+      if (x !== "Autre") return x;
+      const detail = v(n + "_autre");
+      return detail ? "Autre : " + detail : "Autre";
+    }).join(", ");
+    return {
+      prenom: v("prenom"), nom: v("nom"), email: v("email"), telephone: v("telephone"),
+      societe: v("societe"), profil: many("profil"), besoin: many("besoin"), creneau: many("creneau"),
+      message: v("message"), consentement: fd.get("consentement") ? "Oui" : "", website: v("website")
+    };
+  }
+
+  function validate(d) {
+    if (!d.prenom || !d.nom) return "Indiquez votre prénom et votre nom.";
+    if (!d.email && !d.telephone) return "Indiquez un e-mail ou un numéro de téléphone.";
+    if (d.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email)) return "L’adresse e-mail n’est pas valide.";
+    if (!d.profil) return "Choisissez au moins une réponse dans « Vous êtes… ».";
+    if (!d.consentement) return "Cochez la case de consentement pour qu’on puisse vous rappeler.";
+    return "";
+  }
+
+  async function send(d) {
+    const { action, map } = formTarget();
+    const body = new URLSearchParams();
+    Object.keys(map).forEach((field) => { if (d[field] !== undefined) body.append(map[field], d[field]); });
+    await fetch(action, { method: "POST", mode: "no-cors", body });
+  }
+
+  // Si le wifi du salon coupe, la demande est gardée et renvoyée plus tard
+  function readQueue() { try { return JSON.parse(localStorage.getItem(QUEUE_KEY) || "[]"); } catch (e) { return []; } }
+  function writeQueue(q) { try { localStorage.setItem(QUEUE_KEY, JSON.stringify(q)); } catch (e) {} }
+  async function flushQueue() {
+    const q = readQueue(); if (!q.length) return;
+    const left = [];
+    for (const d of q) { try { await send(d); } catch (e) { left.push(d); } }
+    writeQueue(left);
+  }
+  window.addEventListener("online", flushQueue);
+  flushQueue();
+
+  form.addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    errorBox.textContent = "";
+    const d = collect();
+    if (d.website) return;
+    const err = validate(d);
+    if (err) { errorBox.textContent = err; return; }
+    btn.disabled = true; btn.textContent = "Envoi…";
+    try { await send(d); } catch (e) { const q = readQueue(); q.push(d); writeQueue(q); }
+    form.hidden = true; done.hidden = false;
+    btn.disabled = false; btn.textContent = "Je souhaite être rappelé";
+    document.getElementById("rappel").scrollIntoView();
+  });
+
+  document.getElementById("again").addEventListener("click", () => {
+    form.reset(); syncOthers(); done.hidden = true; form.hidden = false;
+  });
+</script>
+</body>
+</html>
